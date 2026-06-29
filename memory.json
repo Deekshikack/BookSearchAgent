@@ -1,0 +1,38 @@
+[
+  {
+    "role": "user",
+    "content": "search book atomic agent"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "We should use book_search tool. Provide call.",
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "We should use book_search tool. Provide call.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "search book atomic agent"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "User requests \"search book atomic agent\". We must use book_search tool. Provide minimal answer \"Sure, searching...\" Then call function.",
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User requests \"search book atomic agent\". We must use book_search tool. Provide minimal answer \"Sure, searching...\" Then call function.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  }
+]
